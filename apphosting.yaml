@@ -1,0 +1,17 @@
+# Yeh apphosting.yaml file hai
+
+# Apne backend ka region (location) set karein
+location: us-central1
+
+# Yahaan environment variables (API keys) set karein
+runConfig:
+  environmentVariables:
+    - variable: NEXT_PUBLIC_RAZORPAY_KEY_ID
+      value: 'AAPKI_KEY_ID_YAHAN_DAALEIN'
+    - variable: RAZORPAY_SECRET
+      value: 'AAPKA_SECRET_KEY_YAHAN_DAALEIN'
+
+# Yeh Firebase ko batata hai ki server kaise chalana hai
+# (Yeh hissa pehle se hi aapke code ke liye set hona chahiye,
+# lekin agar pehle se nahi hai toh isse add karein)
+entryPoint: npm run start
